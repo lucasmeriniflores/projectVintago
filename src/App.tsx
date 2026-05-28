@@ -1103,9 +1103,9 @@ export default function App() {
                   <div className="w-10 h-10 rounded-full bg-brand-teal/10 text-brand-teal flex items-center justify-center shrink-0">
                     <CreditCard className="w-5 h-5 text-brand-teal" />
                   </div>
-                  <h4 className="font-serif font-extrabold text-[#4B4B4B] text-base leading-none pt-2">Livre de Comissões</h4>
+                  <h4 className="font-serif font-extrabold text-[#4B4B4B] text-base leading-none pt-2">Sem Tempo de Espera</h4>
                   <p className="text-neutral-500 leading-relaxed font-semibold">
-                    Evite faturamentos inflados de assessorias corporativas. Pague o preço base limpo diretamente ao proprietário do veículo antigo.
+                    Evite tempo mínimo para fechar o contrato, fale diretamente ao proprietário do veículo antigo.
                   </p>
                 </div>
 
@@ -1115,7 +1115,7 @@ export default function App() {
                   </div>
                   <h4 className="font-serif font-extrabold text-[#4B4B4B] text-base leading-none pt-2">Calendários Sincronizados</h4>
                   <p className="text-neutral-500 leading-relaxed font-semibold">
-                    Consulte os dias indisponíveis no calendário de cada veículo antes de mandar mensagem no WhatsApp para fechar. Transparência pré-agendada.
+                    Consulte os dias indisponíveis no calendário de cada veículo antes de mandar mensagem no chat para fechar. Transparência pré-agendada.
                   </p>
                 </div>
               </div>
