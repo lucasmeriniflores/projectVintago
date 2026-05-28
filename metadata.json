@@ -1,0 +1,6 @@
+{
+  "name": "Vintago",
+  "description": "Plataforma de aluguel de carros clássicos e vintage para eventos e casamentos, com central de suporte e SOS para emergências.",
+  "requestFramePermissions": ["geolocation"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
